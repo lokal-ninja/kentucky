@@ -1,6 +1,6 @@
 ---
 title: St Matthews
 url: /st-matthews/
-latitude: 38.258
-longitude: -85.637
+latitude: 38.254
+longitude: -85.655
 ---
