@@ -1,6 +1,6 @@
 ---
 title: Sonora
 url: /sonora/
-latitude: 37.522
-longitude: -85.883
+latitude: 37.503
+longitude: -85.884
 ---

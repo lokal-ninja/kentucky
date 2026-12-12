@@ -1,6 +1,6 @@
 ---
 title: Flemingsburg
 url: /flemingsburg/
-latitude: 38.419
-longitude: -83.736
+latitude: 38.431
+longitude: -83.741
 ---
