@@ -1,6 +1,6 @@
 ---
 title: Hebron
 url: /hebron/
-latitude: 39.058
-longitude: -84.705
+latitude: 39.078
+longitude: -84.707
 ---
